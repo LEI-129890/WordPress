@@ -34,7 +34,7 @@ WordPress/
 | Serviço | Endereço | Utilizador | Password |
 |---|---|---|---|
 | WordPress (site) | http://localhost (porta **80**) | – | – |
-| WordPress (administração) | http://localhost/wp-admin | `WP_ADMIN_USER` | `WP_ADMIN_PASSWORD` |
+| WordPress (administração) | http://localhost/wp-admin | `rafael129890` | `Cv129890-gHNAGfHUUP` |
 | phpMyAdmin | http://localhost:8081 (porta **8081**) | `root` | `antonio2` |
 
 ## Como foram obtidos os ficheiros
